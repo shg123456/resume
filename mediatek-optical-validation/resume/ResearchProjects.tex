@@ -1,0 +1,55 @@
+\newcommand{\projectintro}[1]{#1\par}
+\newcommand{\projectentrygap}{\par\nointerlineskip\vspace{-3pt}}
+\cvsection{Research and Industry Experience}
+\begin{cventries}
+  \setlength{\parskip}{0pt}
+  \renewcommand*{\descriptionstyle}[1]{{\fontsize{9.5pt}{12pt}\bodyfontlight\upshape\color{text} #1}}
+  \cventry
+    {Research Assistant | Advisor: Nathan Youngblood}
+    {University of Pittsburgh}
+    {Pittsburgh, PA}
+    {Spring 2020 - Present}
+    {
+      \projectintro{Built a coherent fiber link to study how an injection-locked laser recovers an optical carrier from a modulated signal.}
+      \begin{itemize}[leftmargin=2ex,topsep=2pt]
+        \item Automated wavelength, power, and frequency sweeps in Python using PyVISA and SCPI. Logged measurements and generated plots for comparison across operating conditions.
+        \item Compared fiber measurements at a $-15$~dB injection ratio with calibrated laser simulations. Mapped stable locking ranges as a function of injection ratio and frequency detuning.
+        \item Used balanced photodetection and PID feedback to stabilize phase-sensitive measurements. Analyzed amplitude and phase modulation transfer to identify unwanted sideband transfer.
+        \item Designed waveguide, coupler, and interferometer layouts for chip-scale integration; supported e-beam fabrication, SEM inspection, and fiber-to-chip alignment.
+      \end{itemize}
+    }\projectentrygap
+  \cventry
+    {Research Intern | Mentor: Joe Wen}
+    {Lumentum Operations LLC}
+    {San Jose, CA}
+    {May 2023 - Aug 2023}
+    {
+      \projectintro{Developed receiver-side equalization to recover communication signals distorted by intersymbol interference.}
+      \begin{itemize}[leftmargin=2ex,topsep=2pt]
+        \item Implemented FIR equalizers in MATLAB and Python and used FFT analysis of measured waveforms to tune filter coefficients.
+        \item Compared filter responses and checked signal recovery after demodulation across multiple test cases.
+      \end{itemize}
+    }\projectentrygap
+  \cventry
+    {Research Assistant | Advisor: Xi-Cheng Zhang}
+    {University of Rochester}
+    {Rochester, NY}
+    {Sep 2017 - Aug 2019}
+    {
+      \projectintro{Studied terahertz emission from liquids excited by ultrashort laser pulses.}
+      \begin{itemize}[leftmargin=2ex,topsep=2pt]
+        \item Measured how temperature, polarity, and viscosity affected emission strength and bandwidth. Analyzed time traces and spectra to assess signal-to-noise ratio and repeatability.
+      \end{itemize}
+    }\projectentrygap
+  \cventry
+    {Research Intern | Mentor: Chao Xu}
+    {Sunny Optics}
+    {Ningbo, China}
+    {May 2018 - Aug 2018}
+    {
+      \projectintro{Designed lenses for automotive LiDAR and mobile cameras in CODE V and Zemax.}
+      \begin{itemize}[leftmargin=2ex,topsep=2pt]
+        \item Optimized designs for optical performance and packaging constraints, then refined alignment with opto-mechanical engineers during lab integration.
+      \end{itemize}
+    }
+\end{cventries}
